@@ -1,0 +1,12 @@
+C:\Октавио\Для колледжа\МДК\MyComponents\DemoApp\obj\Debug\DemoApp.csproj.AssemblyReference.cache
+C:\Октавио\Для колледжа\МДК\MyComponents\DemoApp\obj\Debug\DemoApp.Properties.Resources.resources
+C:\Октавио\Для колледжа\МДК\MyComponents\DemoApp\obj\Debug\DemoApp.csproj.GenerateResource.cache
+C:\Октавио\Для колледжа\МДК\MyComponents\DemoApp\obj\Debug\DemoApp.csproj.CoreCompileInputs.cache
+C:\Октавио\Для колледжа\МДК\MyComponents\DemoApp\bin\Debug\DemoApp.exe.config
+C:\Октавио\Для колледжа\МДК\MyComponents\DemoApp\bin\Debug\DemoApp.exe
+C:\Октавио\Для колледжа\МДК\MyComponents\DemoApp\bin\Debug\DemoApp.pdb
+C:\Октавио\Для колледжа\МДК\MyComponents\DemoApp\bin\Debug\MyComponents.dll
+C:\Октавио\Для колледжа\МДК\MyComponents\DemoApp\bin\Debug\MyComponents.pdb
+C:\Октавио\Для колледжа\МДК\MyComponents\DemoApp\obj\Debug\DemoApp.csproj.Up2Date
+C:\Октавио\Для колледжа\МДК\MyComponents\DemoApp\obj\Debug\DemoApp.exe
+C:\Октавио\Для колледжа\МДК\MyComponents\DemoApp\obj\Debug\DemoApp.pdb

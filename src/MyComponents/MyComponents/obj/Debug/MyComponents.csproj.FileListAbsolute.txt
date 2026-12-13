@@ -1,0 +1,6 @@
+C:\Октавио\Для колледжа\МДК\MyComponents\MyComponents\bin\Debug\MyComponents.dll
+C:\Октавио\Для колледжа\МДК\MyComponents\MyComponents\bin\Debug\MyComponents.pdb
+C:\Октавио\Для колледжа\МДК\MyComponents\MyComponents\obj\Debug\MyComponents.csproj.AssemblyReference.cache
+C:\Октавио\Для колледжа\МДК\MyComponents\MyComponents\obj\Debug\MyComponents.csproj.CoreCompileInputs.cache
+C:\Октавио\Для колледжа\МДК\MyComponents\MyComponents\obj\Debug\MyComponents.dll
+C:\Октавио\Для колледжа\МДК\MyComponents\MyComponents\obj\Debug\MyComponents.pdb
